@@ -1,0 +1,134 @@
+{
+  "Paris": {
+    "attractions": [
+      {"name": "Eiffel Tower", "type": "landmark", "rating": 4.8, "hours": 2, "cost_usd": 20},
+      {"name": "Louvre Museum", "type": "museum", "rating": 4.7, "hours": 3, "cost_usd": 18},
+      {"name": "Arc de Triomphe", "type": "landmark", "rating": 4.6, "hours": 1, "cost_usd": 15},
+      {"name": "Notre-Dame Cathedral", "type": "landmark", "rating": 4.7, "hours": 1.5, "cost_usd": 0},
+      {"name": "Sacré-Cœur", "type": "landmark", "rating": 4.6, "hours": 1, "cost_usd": 0},
+      {"name": "Versailles Palace", "type": "historical", "rating": 4.8, "hours": 4, "cost_usd": 25},
+      {"name": "Seine River Cruise", "type": "activity", "rating": 4.5, "hours": 2, "cost_usd": 30},
+      {"name": "Champs-Élysées", "type": "shopping", "rating": 4.4, "hours": 2, "cost_usd": 0},
+      {"name": "Musée d'Orsay", "type": "museum", "rating": 4.7, "hours": 2.5, "cost_usd": 16},
+      {"name": "Montmartre", "type": "neighborhood", "rating": 4.6, "hours": 2, "cost_usd": 0}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 60, "rating": 3.5},
+      "mid": {"price_per_night": 150, "rating": 4.2},
+      "luxury": {"price_per_night": 450, "rating": 4.9}
+    },
+    "avg_meal_cost": {"budget": 15, "mid": 35, "luxury": 80},
+    "season_info": "Best: Apr-Oct (spring/summer), Avoid: Jan-Feb (cold)",
+    "avg_flight_cost": 650
+  },
+  "Tokyo": {
+    "attractions": [
+      {"name": "Senso-ji Temple", "type": "temple", "rating": 4.7, "hours": 1.5, "cost_usd": 0},
+      {"name": "Tokyo Skytree", "type": "landmark", "rating": 4.6, "hours": 2, "cost_usd": 25},
+      {"name": "Shibuya Crossing", "type": "landmark", "rating": 4.5, "hours": 1, "cost_usd": 0},
+      {"name": "Meiji Shrine", "type": "temple", "rating": 4.6, "hours": 1.5, "cost_usd": 0},
+      {"name": "Tsukiji Fish Market", "type": "market", "rating": 4.5, "hours": 2, "cost_usd": 0},
+      {"name": "Tokyo DisneySea", "type": "theme_park", "rating": 4.8, "hours": 8, "cost_usd": 75},
+      {"name": "Imperial Palace", "type": "historical", "rating": 4.4, "hours": 2, "cost_usd": 0},
+      {"name": "Akihabara District", "type": "shopping", "rating": 4.5, "hours": 3, "cost_usd": 0},
+      {"name": "teamLab Borderless", "type": "museum", "rating": 4.8, "hours": 2.5, "cost_usd": 35},
+      {"name": "Mount Fuji Day Trip", "type": "nature", "rating": 4.9, "hours": 10, "cost_usd": 120}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 50, "rating": 3.8},
+      "mid": {"price_per_night": 130, "rating": 4.3},
+      "luxury": {"price_per_night": 400, "rating": 4.8}
+    },
+    "avg_meal_cost": {"budget": 12, "mid": 30, "luxury": 70},
+    "season_info": "Best: Mar-May, Sep-Nov (mild weather), Avoid: Jun-Aug (hot/humid)",
+    "avg_flight_cost": 950
+  },
+  "Bali": {
+    "attractions": [
+      {"name": "Ubud Monkey Forest", "type": "nature", "rating": 4.5, "hours": 2, "cost_usd": 8},
+      {"name": "Tanah Lot Temple", "type": "temple", "rating": 4.6, "hours": 2, "cost_usd": 5},
+      {"name": "Tegallalang Rice Terrace", "type": "nature", "rating": 4.5, "hours": 2, "cost_usd": 3},
+      {"name": "Uluwatu Temple", "type": "temple", "rating": 4.7, "hours": 2, "cost_usd": 5},
+      {"name": "Mount Batur Sunrise Trek", "type": "nature", "rating": 4.8, "hours": 6, "cost_usd": 50},
+      {"name": "Seminyak Beach", "type": "beach", "rating": 4.4, "hours": 3, "cost_usd": 0},
+      {"name": "Sacred Monkey Sanctuary", "type": "nature", "rating": 4.5, "hours": 2, "cost_usd": 8},
+      {"name": "Tirta Empul Temple", "type": "temple", "rating": 4.6, "hours": 1.5, "cost_usd": 3},
+      {"name": "Nusa Penida Day Trip", "type": "island", "rating": 4.8, "hours": 8, "cost_usd": 60},
+      {"name": "Ubud Art Market", "type": "shopping", "rating": 4.3, "hours": 2, "cost_usd": 0}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 25, "rating": 3.9},
+      "mid": {"price_per_night": 70, "rating": 4.4},
+      "luxury": {"price_per_night": 250, "rating": 4.9}
+    },
+    "avg_meal_cost": {"budget": 8, "mid": 20, "luxury": 50},
+    "season_info": "Best: Apr-Oct (dry season), Avoid: Nov-Mar (rainy)",
+    "avg_flight_cost": 850
+  },
+  "NYC": {
+    "attractions": [
+      {"name": "Statue of Liberty", "type": "landmark", "rating": 4.7, "hours": 3, "cost_usd": 25},
+      {"name": "Central Park", "type": "park", "rating": 4.8, "hours": 3, "cost_usd": 0},
+      {"name": "Empire State Building", "type": "landmark", "rating": 4.6, "hours": 2, "cost_usd": 44},
+      {"name": "Times Square", "type": "landmark", "rating": 4.4, "hours": 1, "cost_usd": 0},
+      {"name": "Metropolitan Museum", "type": "museum", "rating": 4.8, "hours": 4, "cost_usd": 30},
+      {"name": "Brooklyn Bridge", "type": "landmark", "rating": 4.7, "hours": 1.5, "cost_usd": 0},
+      {"name": "9/11 Memorial", "type": "memorial", "rating": 4.8, "hours": 2, "cost_usd": 0},
+      {"name": "Broadway Show", "type": "entertainment", "rating": 4.9, "hours": 3, "cost_usd": 120},
+      {"name": "High Line Park", "type": "park", "rating": 4.6, "hours": 1.5, "cost_usd": 0},
+      {"name": "MoMA", "type": "museum", "rating": 4.7, "hours": 3, "cost_usd": 25}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 120, "rating": 3.6},
+      "mid": {"price_per_night": 250, "rating": 4.1},
+      "luxury": {"price_per_night": 600, "rating": 4.8}
+    },
+    "avg_meal_cost": {"budget": 20, "mid": 50, "luxury": 100},
+    "season_info": "Best: Apr-Jun, Sep-Nov (mild), Avoid: Jan-Feb (cold)",
+    "avg_flight_cost": 400
+  },
+  "Barcelona": {
+    "attractions": [
+      {"name": "Sagrada Familia", "type": "landmark", "rating": 4.8, "hours": 2, "cost_usd": 26},
+      {"name": "Park Güell", "type": "park", "rating": 4.6, "hours": 2, "cost_usd": 10},
+      {"name": "La Rambla", "type": "street", "rating": 4.4, "hours": 1.5, "cost_usd": 0},
+      {"name": "Casa Batlló", "type": "architecture", "rating": 4.7, "hours": 1.5, "cost_usd": 29},
+      {"name": "Gothic Quarter", "type": "neighborhood", "rating": 4.6, "hours": 2, "cost_usd": 0},
+      {"name": "Camp Nou Stadium", "type": "sports", "rating": 4.7, "hours": 2, "cost_usd": 28},
+      {"name": "Barceloneta Beach", "type": "beach", "rating": 4.5, "hours": 3, "cost_usd": 0},
+      {"name": "Casa Milà", "type": "architecture", "rating": 4.6, "hours": 1.5, "cost_usd": 25},
+      {"name": "Magic Fountain Show", "type": "entertainment", "rating": 4.7, "hours": 1, "cost_usd": 0},
+      {"name": "Montjuïc Castle", "type": "historical", "rating": 4.5, "hours": 2, "cost_usd": 5}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 55, "rating": 3.7},
+      "mid": {"price_per_night": 130, "rating": 4.3},
+      "luxury": {"price_per_night": 350, "rating": 4.8}
+    },
+    "avg_meal_cost": {"budget": 14, "mid": 32, "luxury": 70},
+    "season_info": "Best: Apr-Jun, Sep-Oct (pleasant), Avoid: Jul-Aug (crowded/hot)",
+    "avg_flight_cost": 600
+  },
+  "Costa Rica": {
+    "attractions": [
+      {"name": "Arenal Volcano", "type": "nature", "rating": 4.7, "hours": 4, "cost_usd": 50},
+      {"name": "Manuel Antonio Park", "type": "nature", "rating": 4.8, "hours": 5, "cost_usd": 18},
+      {"name": "Monteverde Cloud Forest", "type": "nature", "rating": 4.8, "hours": 4, "cost_usd": 25},
+      {"name": "La Fortuna Waterfall", "type": "nature", "rating": 4.7, "hours": 2, "cost_usd": 18},
+      {"name": "Tabacón Hot Springs", "type": "spa", "rating": 4.6, "hours": 3, "cost_usd": 85},
+      {"name": "Tortuguero Canals", "type": "nature", "rating": 4.7, "hours": 6, "cost_usd": 70},
+      {"name": "Zip Lining", "type": "adventure", "rating": 4.8, "hours": 3, "cost_usd": 65},
+      {"name": "Poás Volcano", "type": "nature", "rating": 4.6, "hours": 3, "cost_usd": 15},
+      {"name": "White Water Rafting", "type": "adventure", "rating": 4.7, "hours": 4, "cost_usd": 80},
+      {"name": "Sloth Sanctuary", "type": "nature", "rating": 4.8, "hours": 2, "cost_usd": 30}
+    ],
+    "hotels": {
+      "budget": {"price_per_night": 40, "rating": 3.8},
+      "mid": {"price_per_night": 90, "rating": 4.3},
+      "luxury": {"price_per_night": 280, "rating": 4.9}
+    },
+    "avg_meal_cost": {"budget": 10, "mid": 25, "luxury": 55},
+    "season_info": "Best: Dec-Apr (dry season), Avoid: May-Nov (rainy)",
+    "avg_flight_cost": 500
+  }
+}
